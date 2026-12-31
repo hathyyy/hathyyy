@@ -1,30 +1,32 @@
-## # HATHYYY
+I’m Hathim 
 
-**Technology · Creativity · Business**
+**Technology · Creativity · Enterpuner**
 
-I'm Hathim — an aspiring entrepreneur interested in the evolving intersection of technology, creative thinking and business.
+I’m building **HAVI CREATE**, a creative venture focused on web design and digital content. I like taking an idea and shaping it into something people can use.
 
-I enjoy exploring ideas, shaping digital experiences and discovering new ways to turn concepts into meaningful ventures. My interests extend across artificial intelligence, design, brand development and entrepreneurship.
+### What I do
 
-Currently developing **HAVI CREATE**, a creative venture focused on web design and digital content.
+- 🌐 **Web design:** websites and digital experiences
+- 🎨 **Design and content:** visuals, brand development and digital content
+- 🤖 **AI-assisted development:** turning concepts into working builds faster
 
-### INTERESTS & FOCUS
+### Tools
 
-- **Business** — HAVI CREATE, Entrepreneurship
-- **Creative** — Figma, Framer, Canva
-- **Technology** — AI-assisted Development, Web Design
-- **Productivity** — Notion, Obsidian, Google Sheets
-- **Deployment** — Vercel, Netlify, Cloudflare
-- **Version Control** — Git, GitHub
+**Design:** Figma · Framer · Canva  
+**Deploy:** Vercel · Netlify · Cloudflare  
+**Workflow:** Git · GitHub · Notion · Obsidian · Google Sheets
 
-### CURRENTLY EXPLORING
+### Currently exploring
 
-Digital innovation, creative technology, business development and new opportunities in the digital space.
+Creative technology, business development and new opportunities in the digital space.
 
-### CONNECT
+### Let’s connect
 
-Instagram · Portfolio · GitHub
+Have an idea or need a website? Message me on [Instagram](https://www.instagram.com/hathyyy.mp4).
 
+---
+
+*Curious mind. Creative soul. Always building. ✦*
 <!--
 **hathyyy/hathyyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
